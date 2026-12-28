@@ -1,0 +1,6 @@
+Ran 24 tests in 8.178s
+
+OK
+2026-12-28 06:55:40,338 INFO coc_rewards: sources: fan-sites; upload: off (dry run)
+2026-12-28 06:55:56,833 INFO coc_rewards: fan-sites: 93 voucher links seen, 68 new
+2026-12-28 06:55:56,839 INFO coc_rewards: run done: {'fan-sites': {'seen': 93, 'new': 68}, 'published': 13, 'held_back': 55, 'github': 'dry-run (no GITHUB_TOKEN)'}

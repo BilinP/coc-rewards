@@ -1,0 +1,46 @@
+name: Submit a reward link
+description: Tell us about a Clash of Clans reward link the API is missing.
+title: "[Reward] "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! Submissions are checked by hand before anything is added.
+        Only official links count: `https://link.clashofclans.com/...?action=voucher&code=...`
+        or `https://store.supercell.com/clashofclans/product/...`. Short links and
+        redirects are not accepted.
+  - type: input
+    id: link
+    attributes:
+      label: Reward link
+      placeholder: https://link.clashofclans.com/en/?action=voucher&code=...
+    validations:
+      required: true
+  - type: input
+    id: reward
+    attributes:
+      label: What does it give?
+      placeholder: 1x Study Soup
+    validations:
+      required: true
+  - type: input
+    id: expires
+    attributes:
+      label: End date (if known)
+      placeholder: 2027-01-07
+  - type: input
+    id: source
+    attributes:
+      label: Where did you find it?
+      description: A page, post or video where Supercell or a site shared it.
+      placeholder: https://...
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: The link opens on the official Clash of Clans or Supercell Store address.
+          required: true

@@ -1,0 +1,41 @@
+{
+  "api_version": 1,
+  "name": "Clash of Clans reward links",
+  "updated": "2026-12-28T21:28:48Z",
+  "rules": {
+    "min_sources": 3,
+    "fresh_days": 7
+  },
+  "counts": {
+    "rewards": 19,
+    "active": 2,
+    "vouchers": 16,
+    "store-gifts": 3,
+    "history": 73
+  },
+  "endpoints": {
+    "rewards": {
+      "url": "https://raw.githubusercontent.com/BilinP/coc-rewards/main/api/v1/rewards.json",
+      "description": "Every live, trusted reward link (vouchers and store gifts), newest first."
+    },
+    "active": {
+      "url": "https://raw.githubusercontent.com/BilinP/coc-rewards/main/api/v1/active.json",
+      "description": "Live links with a known end date that hasn't passed, ending soonest first."
+    },
+    "vouchers": {
+      "url": "https://raw.githubusercontent.com/BilinP/coc-rewards/main/api/v1/vouchers.json",
+      "description": "Live voucher links only (open in the game)."
+    },
+    "store-gifts": {
+      "url": "https://raw.githubusercontent.com/BilinP/coc-rewards/main/api/v1/store-gifts.json",
+      "description": "Live Supercell Store gifts only (claim with a Supercell ID)."
+    },
+    "history": {
+      "url": "https://raw.githubusercontent.com/BilinP/coc-rewards/main/api/v1/history.json",
+      "description": "Every link ever found, including expired and removed ones."
+    }
+  },
+  "schema": "https://raw.githubusercontent.com/BilinP/coc-rewards/main/api/v1/schema.json",
+  "docs": "https://raw.githubusercontent.com/BilinP/coc-rewards/main/API.md",
+  "note": "Supercell has no public way to check a voucher: a listed link may already be used up. Only the game can tell."
+}

@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "schema.json",
+  "title": "Clash of Clans reward link",
+  "type": "object",
+  "required": [
+    "kind",
+    "code",
+    "url",
+    "label",
+    "posted",
+    "expires",
+    "status",
+    "first_seen",
+    "source_count",
+    "trusted",
+    "sources"
+  ],
+  "properties": {
+    "kind": {
+      "enum": [
+        "voucher",
+        "store_gift"
+      ],
+      "description": "voucher = opens in the game; store_gift = Supercell Store item"
+    },
+    "code": {
+      "type": "string",
+      "description": "Stable id: voucher UUID, or 'store-<id>' for a store gift"
+    },
+    "url": {
+      "type": "string",
+      "format": "uri",
+      "description": "Clean official link, rebuilt from the code"
+    },
+    "label": {
+      "type": "string",
+      "description": "Reward as the source site describes it"
+    },
+    "official": {
+      "type": "boolean"
+    },
+    "posted": {
+      "type": "string",
+      "description": "YYYY-MM-DD a site says it was added, or ''"
+    },
+    "expires": {
+      "type": "string",
+      "description": "YYYY-MM-DD end date a site gives, or ''"
+    },
+    "status": {
+      "enum": [
+        "active",
+        "listed",
+        "expired",
+        "removed"
+      ],
+      "description": "active = end date not passed; listed = on a site, no end date; expired = marked expired or end date passed; removed = no site has listed it for 2 days"
+    },
+    "first_seen": {
+      "type": "string",
+      "description": "When the crawler first found it (UTC)"
+    },
+    "last_seen": {
+      "type": "string",
+      "description": "history.json only: last day a site listed it (YYYY-MM-DD)"
+    },
+    "new_since_start": {
+      "type": "boolean"
+    },
+    "source_count": {
+      "type": "integer",
+      "description": "Number of different websites"
+    },
+    "trusted": {
+      "enum": [
+        "official",
+        "end_date",
+        "agreed",
+        "fresh",
+        null
+      ],
+      "description": "Why it is listed; null in history.json when it isn't"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

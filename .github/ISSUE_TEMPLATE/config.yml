@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: API documentation
+    url: https://github.com/BilinP/coc-rewards/blob/main/API.md
+    about: Endpoints, fields and examples for reading the reward links.

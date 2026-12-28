@@ -1,0 +1,1702 @@
+{
+  "schema": 1,
+  "about": "Clash of Clans reward (voucher) links found on public pages. kind 'voucher' = link.clashofclans.com voucher link, 'store_gift' = Supercell Store free-gift product. 'posted' = date the source page says it was added (empty if unknown). 'expires' = end date a page gives (empty if none). 'status': 'active' (end date not passed), 'listed' (still on a site, no end date known), 'expired' or 'removed' (no site has listed it for 2 days); expired and removed links are never listed here. Supercell has no public way to check a voucher, so a listed link may still be used up or already claimed. A link is listed if a page gives a future end date ('end_date'), at least 1 different websites list it ('agreed'), or it was added in the last 0 days ('fresh'); see 'trusted'.",
+  "min_sources": 1,
+  "fresh_days": 0,
+  "count": 73,
+  "vouchers": [
+    {
+      "kind": "store_gift",
+      "code": "store-5aad583c",
+      "url": "https://store.supercell.com/clashofclans/product/free-gift-/5aad583c",
+      "label": "x200000 Elixir",
+      "official": false,
+      "posted": "2026-12-28",
+      "expires": "2026-12-29",
+      "status": "active",
+      "first_seen": "2026-12-28T09:51:51Z",
+      "new_since_start": true,
+      "source_count": 1,
+      "trusted": "end_date",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://clashloot.gg/coc/codes"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:55Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "cf429ed9-9889-44cd-a8bc-ebdc74ad6abd",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=cf429ed9-9889-44cd-a8bc-ebdc74ad6abd",
+      "label": "CLASHMAS 1x Builder Bite",
+      "official": false,
+      "posted": "2026-12-25",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:06Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://brawlnetwork.com/coc-rewards/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://keygold.gg/blog/detail/clash-of-clans-codes"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:49Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "eb1fa994-4e60-449c-8471-52a8899b448c",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=eb1fa994-4e60-449c-8471-52a8899b448c",
+      "label": "CLASHMAS 6,500 Dark Elixir",
+      "official": false,
+      "posted": "2026-12-25",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:05Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://brawlnetwork.com/coc-rewards/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://keygold.gg/blog/detail/clash-of-clans-codes"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:48Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "c7171f9c-1950-4b1f-8031-f1e88dc56fa5",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=c7171f9c-1950-4b1f-8031-f1e88dc56fa5",
+      "label": "CLASHMAS 10x Gems",
+      "official": false,
+      "posted": "2026-12-25",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:05Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://brawlnetwork.com/coc-rewards/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://keygold.gg/blog/detail/clash-of-clans-codes"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:47Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "a2e36eae-b581-490c-9481-de550401c539",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=a2e36eae-b581-490c-9481-de550401c539",
+      "label": "CLASHMAS 7,000 Dark Elixir",
+      "official": false,
+      "posted": "2026-12-25",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:05Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://brawlnetwork.com/coc-rewards/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://keygold.gg/blog/detail/clash-of-clans-codes"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:49Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "7e6bc9d2-17e2-42a9-b148-f66e389476d8",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=7e6bc9d2-17e2-42a9-b148-f66e389476d8",
+      "label": "CLASHMAS 5x Gems",
+      "official": false,
+      "posted": "2026-12-25",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:05Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://brawlnetwork.com/coc-rewards/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://keygold.gg/blog/detail/clash-of-clans-codes"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:47Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "6500a0cf-2a5e-481f-902a-e6b2114f7855",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=6500a0cf-2a5e-481f-902a-e6b2114f7855",
+      "label": "CLASHMAS 500,000 Gold",
+      "official": false,
+      "posted": "2026-12-25",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:05Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://brawlnetwork.com/coc-rewards/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://keygold.gg/blog/detail/clash-of-clans-codes"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:47Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "3314def3-6ab2-4f4e-893c-24dc03e238db",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=3314def3-6ab2-4f4e-893c-24dc03e238db",
+      "label": "CLASHMAS 700,000 Gold",
+      "official": false,
+      "posted": "2026-12-25",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:05Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://brawlnetwork.com/coc-rewards/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://keygold.gg/blog/detail/clash-of-clans-codes"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:48Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "23a7c320-6aa8-4539-99fd-e881fb5ec302",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=23a7c320-6aa8-4539-99fd-e881fb5ec302",
+      "label": "CLASHMAS 1x Study Soup",
+      "official": false,
+      "posted": "2026-12-25",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:05Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://brawlnetwork.com/coc-rewards/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://keygold.gg/blog/detail/clash-of-clans-codes"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:49Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "1b61c7f1-bb39-4fdc-8a96-d136a939195e",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=1b61c7f1-bb39-4fdc-8a96-d136a939195e",
+      "label": "CLASHMAS 600,000 Gold",
+      "official": false,
+      "posted": "2026-12-25",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:05Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://brawlnetwork.com/coc-rewards/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://keygold.gg/blog/detail/clash-of-clans-codes"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:47Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "f4cede3d-1abf-48e0-b48f-934a4208d614",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=f4cede3d-1abf-48e0-b48f-934a4208d614",
+      "label": "CLASHMAS 6,000 Dark Elixir",
+      "official": false,
+      "posted": "2026-12-25",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:04Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://brawlnetwork.com/coc-rewards/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://keygold.gg/blog/detail/clash-of-clans-codes"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:48Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "9b75195a-c0d8-4943-96c2-8e5d7514f569",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=9b75195a-c0d8-4943-96c2-8e5d7514f569",
+      "label": "CLASHMAS 600,000 Elixir",
+      "official": false,
+      "posted": "2026-12-25",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:04Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://brawlnetwork.com/coc-rewards/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://keygold.gg/blog/detail/clash-of-clans-codes"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:48Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "4f2dd792-9d82-4db6-8ae2-4d374c1c678c",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=4f2dd792-9d82-4db6-8ae2-4d374c1c678c",
+      "label": "CLASHMAS 700,000 Elixir",
+      "official": false,
+      "posted": "2026-12-25",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:04Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://brawlnetwork.com/coc-rewards/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://keygold.gg/blog/detail/clash-of-clans-codes"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:48Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "35fdbf09-c8e1-445f-997f-37814ea5510d",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=35fdbf09-c8e1-445f-997f-37814ea5510d",
+      "label": "CLASHMAS 500,000 Elixir",
+      "official": false,
+      "posted": "2026-12-25",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:04Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://brawlnetwork.com/coc-rewards/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://keygold.gg/blog/detail/clash-of-clans-codes"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:48Z"
+    },
+    {
+      "kind": "store_gift",
+      "code": "store-f751e9f8",
+      "url": "https://store.supercell.com/clashofclans/product/merry-clashmas-/f751e9f8",
+      "label": "x1 Shield Banner + x1 Book of Fighting + x1 Rune of Elixir + x1 Research Potion",
+      "official": false,
+      "posted": "2026-12-24",
+      "expires": "2027-01-07",
+      "status": "active",
+      "first_seen": "2026-12-28T09:58:55Z",
+      "new_since_start": true,
+      "source_count": 1,
+      "trusted": "end_date",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://clashloot.gg/coc/codes"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:55Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "b4dc0a2e-ce0e-4f8f-94b9-3172fce62362",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=b4dc0a2e-ce0e-4f8f-94b9-3172fce62362",
+      "label": "X1 Study Soup",
+      "official": false,
+      "posted": "2026-12-23",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T09:51:51Z",
+      "new_since_start": true,
+      "source_count": 1,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://clashloot.gg/coc/codes"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:55Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "c1929e8e-e495-4096-a859-84008ba2209a",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=c1929e8e-e495-4096-a859-84008ba2209a",
+      "label": "VOUCHER 50000x Gold",
+      "official": false,
+      "posted": "2026-01-28",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:06Z",
+      "new_since_start": false,
+      "source_count": 4,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://brawlnetwork.com/coc-rewards/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://clashloot.gg/coc/codes"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://keygold.gg/blog/detail/clash-of-clans-codes"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:56Z"
+    },
+    {
+      "kind": "store_gift",
+      "code": "store-369abb3e",
+      "url": "https://store.supercell.com/clashofclans/product/merry-clashmas-/369abb3e",
+      "label": "Christmas | Clashmas Sleigh",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T09:58:24Z",
+      "new_since_start": true,
+      "source_count": 1,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:24Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "c9a5b200-e876-4e73-97b9-4e0e6c2b248c",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=c9a5b200-e876-4e73-97b9-4e0e6c2b248c",
+      "label": "Claim Study Soup",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T08:47:53Z",
+      "new_since_start": true,
+      "source_count": 1,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://keygold.gg/blog/detail/clash-of-clans-codes"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:47Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "ca89cd4a-2f86-44d3-b161-4a47ee257df3",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=ca89cd4a-2f86-44d3-b161-4a47ee257df3",
+      "label": "270 Golden Boot Medals",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:32Z",
+      "new_since_start": false,
+      "source_count": 1,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
+        }
+      ],
+      "last_seen": "2026-12-28T08:47:47Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "310fa50c-7f22-4afd-bbcb-a8be48498a50",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=310fa50c-7f22-4afd-bbcb-a8be48498a50",
+      "label": "100 Golden Boot Medals",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:31Z",
+      "new_since_start": false,
+      "source_count": 1,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:41Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "ebf01ea0-d939-487d-85ce-21d52647f0e5",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=ebf01ea0-d939-487d-85ce-21d52647f0e5",
+      "label": "Meteor Crown",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:27Z",
+      "new_since_start": false,
+      "source_count": 1,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:36Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "9f7dea72-b0b8-4d1a-bef2-58958aea0a4e",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=9f7dea72-b0b8-4d1a-bef2-58958aea0a4e",
+      "label": "Free Card Pack x 1",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:27Z",
+      "new_since_start": false,
+      "source_count": 1,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:36Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "8c8abb8a-879a-4c02-a385-af122976a69c",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=8c8abb8a-879a-4c02-a385-af122976a69c",
+      "label": "1 x Clan Castle Cake",
+      "official": false,
+      "posted": "",
+      "expires": "2026-05-08",
+      "status": "expired",
+      "first_seen": "2026-12-28T07:23:27Z",
+      "new_since_start": false,
+      "source_count": 1,
+      "trusted": null,
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:37Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "1d010913-b7ab-40b5-a782-2e29a4139118",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=1d010913-b7ab-40b5-a782-2e29a4139118",
+      "label": "Mighty Morsel",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:27Z",
+      "new_since_start": false,
+      "source_count": 1,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:37Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "c4fda901-9728-4a46-9486-a025f728ffb2",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=c4fda901-9728-4a46-9486-a025f728ffb2",
+      "label": "Twitter Celebration | Crown Sword Decoration",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:20Z",
+      "new_since_start": false,
+      "source_count": 1,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:30Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "a8377603-2829-43f9-a9d4-3b9d57b65f1c",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=a8377603-2829-43f9-a9d4-3b9d57b65f1c",
+      "label": "Clash Unleashed | 200 Sweet Elixir and 200 Cookie Medals",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:20Z",
+      "new_since_start": false,
+      "source_count": 1,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:29Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "a732966a-d7cb-46d6-b0e9-696fe919f1ae",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=a732966a-d7cb-46d6-b0e9-696fe919f1ae",
+      "label": "Event Reward | Duck Bath Decoration/500 gems",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:20Z",
+      "new_since_start": false,
+      "source_count": 1,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:30Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "5bfda93c-942e-4586-81a1-5b1dbbf9f93b",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=5bfda93c-942e-4586-81a1-5b1dbbf9f93b",
+      "label": "Creator Reward | 150 Super Medals and 150 Ice Cubes",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:20Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:41Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "207778c1-2743-4287-92c2-9bdfc7cc6d13",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=207778c1-2743-4287-92c2-9bdfc7cc6d13",
+      "label": "Creator Reward | 150 Super Medals and 150 Ice Cubes",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:20Z",
+      "new_since_start": false,
+      "source_count": 1,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:30Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "fa543bca-f215-4348-b180-ef1b62283074",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=fa543bca-f215-4348-b180-ef1b62283074",
+      "label": "Clash Unleashed | 200 Sweet Elixir and 150 Cookie Medals",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:19Z",
+      "new_since_start": false,
+      "source_count": 1,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:29Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "4896ab4c-4321-4175-9d9d-b4a758587b82",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=4896ab4c-4321-4175-9d9d-b4a758587b82",
+      "label": "Clash Unleashed | 50 Glowy Ores",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:19Z",
+      "new_since_start": false,
+      "source_count": 1,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:29Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "3d599d19-f313-4a2c-86db-013264bfdb5b",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=3d599d19-f313-4a2c-86db-013264bfdb5b",
+      "label": "Anime Clash | 150 Magical Crystals and 150 Magic Medals",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:19Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:41Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "0c2f8d2b-6cbe-42ae-a169-e172cd1ec4d6",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=0c2f8d2b-6cbe-42ae-a169-e172cd1ec4d6",
+      "label": "Treasure Hunt | 5x Chests",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:19Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:41Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "d3c7695b-682a-4d85-bf3d-50d479550961",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=d3c7695b-682a-4d85-bf3d-50d479550961",
+      "label": "Mini Spotlight | 100 Super Medals and 300 Ice Cubes",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:18Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:40Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "7cb7efb7-90db-4c1b-850f-51009d33e432",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=7cb7efb7-90db-4c1b-850f-51009d33e432",
+      "label": "Hammer Jam | Hammer Jam Chest",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:18Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:40Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "53cac1a1-0186-47fa-b004-120be2da8faf",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=53cac1a1-0186-47fa-b004-120be2da8faf",
+      "label": "Hammer Jam | Hammer Jam Chest",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:18Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:39Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "53a84a01-ac52-4502-a7a0-0a0b70a7cd93",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=53a84a01-ac52-4502-a7a0-0a0b70a7cd93",
+      "label": "Treasure Hunt | 3x Chests",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:18Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:40Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "1e40f215-d230-4eab-ac6f-ba6fd909a813",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=1e40f215-d230-4eab-ac6f-ba6fd909a813",
+      "label": "Mashup Mania | 150 Sour Elixir and Mashup Medals",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:18Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:40Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "11219890-f0a7-4ea5-98b6-443a964ba586",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=11219890-f0a7-4ea5-98b6-443a964ba586",
+      "label": "Hammer Jam | Hammer Jam Chest",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:18Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:40Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "ed17b685-b95d-4a6b-a81e-b112177a58b5",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=ed17b685-b95d-4a6b-a81e-b112177a58b5",
+      "label": "Magic Snack Freebie Event | 1x Builder Bite Magic Snack",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "expired",
+      "first_seen": "2026-12-28T07:23:17Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": null,
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:38Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "a364f5d3-ec0c-4b05-9b16-2b9581cd76b3",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=a364f5d3-ec0c-4b05-9b16-2b9581cd76b3",
+      "label": "Magic Snack Freebie Event | 1x Study Soup",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "expired",
+      "first_seen": "2026-12-28T07:23:17Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": null,
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:38Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "43b43f57-c75c-41ab-b775-0eedd22b0837",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=43b43f57-c75c-41ab-b775-0eedd22b0837",
+      "label": "Magic Snack Freebie Event | Clan Castle Cake",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "expired",
+      "first_seen": "2026-12-28T07:23:17Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": null,
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:38Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "3bb41503-7a3f-4540-9e4c-7252b461500a",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=3bb41503-7a3f-4540-9e4c-7252b461500a",
+      "label": "Clashmas 2024 | 1x Chest",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:17Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:39Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "ee8b2850-c853-40ef-bfe6-68193462641f",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=ee8b2850-c853-40ef-bfe6-68193462641f",
+      "label": "Magic Snack Freebie Event | Power Pancake",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "expired",
+      "first_seen": "2026-12-28T07:23:16Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": null,
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:39Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "49b88ec8-1492-41d2-a801-c618df89dece",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=49b88ec8-1492-41d2-a801-c618df89dece",
+      "label": "Magic Snack Freebie Event | Clan Castle Cake",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:16Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:39Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "1b88eadf-40aa-498a-9049-6b612b18c6c9",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=1b88eadf-40aa-498a-9049-6b612b18c6c9",
+      "label": "Magic Snack Freebie Event | Training Treat",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "expired",
+      "first_seen": "2026-12-28T07:23:16Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": null,
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:39Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "00406707-a9bd-4476-a29f-45591bb07e1a",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=00406707-a9bd-4476-a29f-45591bb07e1a",
+      "label": "Magic Snack Freebie Event | Mighty Morsel",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "expired",
+      "first_seen": "2026-12-28T07:23:16Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": null,
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:39Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "feafec15-d73f-4153-b156-fc86ed50e65f",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=feafec15-d73f-4153-b156-fc86ed50e65f",
+      "label": "Friend or Foe Event | 500 Event Tickets",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:15Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:38Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "f6db94c9-d05e-4a2f-9926-a83e9285116c",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=f6db94c9-d05e-4a2f-9926-a83e9285116c",
+      "label": "Clash Anytime update | 1x Builder Bite, 1x Clan Castle Cake, 1x Study Soup, 1x Mighty Morsel and 1x Power Pancakes",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:15Z",
+      "new_since_start": false,
+      "source_count": 1,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:25Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "97631b96-3da8-4014-921b-58f5a86c89f0",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=97631b96-3da8-4014-921b-58f5a86c89f0",
+      "label": "Treasure Hunt | 5x Chests",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:15Z",
+      "new_since_start": false,
+      "source_count": 1,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:25Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "6d643b59-10f8-4e94-bf6e-ef53eac422db",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=6d643b59-10f8-4e94-bf6e-ef53eac422db",
+      "label": "Friend or Foe Event | 150 Champ Medals",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:15Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:38Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "2b384f2d-cf45-4ad8-aa03-c181615f6946",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=2b384f2d-cf45-4ad8-aa03-c181615f6946",
+      "label": "June 2025 Update | Justice Sword Decoration",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:15Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:37Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "ef846788-f7ca-45bb-b221-6dec9c812ce2",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=ef846788-f7ca-45bb-b221-6dec9c812ce2",
+      "label": "October 2025 Update | 2x Clan Castle Cakes",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:14Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:37Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "e2dbea65-31d9-4831-981d-8f284be1fa9e",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=e2dbea65-31d9-4831-981d-8f284be1fa9e",
+      "label": "October 2025 Update | 2x Mighty Morsels",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:14Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:37Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "d5c3f16c-2ccb-4d59-8737-2672add83242",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=d5c3f16c-2ccb-4d59-8737-2672add83242",
+      "label": "5 Treasure Chests",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:14Z",
+      "new_since_start": false,
+      "source_count": 1,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:25Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "c339f93a-d3fb-4d9c-840d-ea908836a7ef",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=c339f93a-d3fb-4d9c-840d-ea908836a7ef",
+      "label": "October 2025 Update | 2x Builder Bites",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:14Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:37Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "b668de5f-e67a-4ad2-897a-30e7f1a54c2a",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=b668de5f-e67a-4ad2-897a-30e7f1a54c2a",
+      "label": "November 2025 Update | 3x Treasure Chests",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:14Z",
+      "new_since_start": false,
+      "source_count": 1,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:24Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "2f14eeba-2ba2-459f-be7d-31915d09d158",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=2f14eeba-2ba2-459f-be7d-31915d09d158",
+      "label": "Treasure Chest",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:14Z",
+      "new_since_start": false,
+      "source_count": 1,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:23Z"
+    },
+    {
+      "kind": "store_gift",
+      "code": "store-8cc1bebc",
+      "url": "https://store.supercell.com/clashofclans/product/free-gift-/8cc1bebc",
+      "label": "3x Card Packs",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:13Z",
+      "new_since_start": false,
+      "source_count": 1,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:22Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "e239d1f5-3bb2-41c5-9e2d-2b468ef07412",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=e239d1f5-3bb2-41c5-9e2d-2b468ef07412",
+      "label": "1x Card Pack",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:13Z",
+      "new_since_start": false,
+      "source_count": 2,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        },
+        {
+          "name": "fan-sites",
+          "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:36Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "a87864b9-e337-42e0-abbe-8344f4204929",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=a87864b9-e337-42e0-abbe-8344f4204929",
+      "label": "1x Clan Castle Cake",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:13Z",
+      "new_since_start": false,
+      "source_count": 1,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:22Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "8859acac-a3a2-4802-88c7-019b9bd80e1c",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=8859acac-a3a2-4802-88c7-019b9bd80e1c",
+      "label": "Meteor Sword decoration",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:13Z",
+      "new_since_start": false,
+      "source_count": 1,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:23Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "6fbc8c97-3953-4288-aa9b-021a5e8e4a6d",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=6fbc8c97-3953-4288-aa9b-021a5e8e4a6d",
+      "label": "50 Gems",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:13Z",
+      "new_since_start": false,
+      "source_count": 1,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:22Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "45287df2-26e8-428e-b5b8-5486cf619567",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=45287df2-26e8-428e-b5b8-5486cf619567",
+      "label": "Clash of Clans June 2026 update | 1x Clan Castle Cake",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:13Z",
+      "new_since_start": false,
+      "source_count": 1,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:23Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "370cb436-8650-4593-baab-5e3444f1bcbb",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=370cb436-8650-4593-baab-5e3444f1bcbb",
+      "label": "Mighty Morsel",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:13Z",
+      "new_since_start": false,
+      "source_count": 1,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:23Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "105ec54e-5e80-40aa-8e5e-4c6fb8b37231",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=105ec54e-5e80-40aa-8e5e-4c6fb8b37231",
+      "label": "Inside The Builder’s Hut | Treasure Chest",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:13Z",
+      "new_since_start": false,
+      "source_count": 1,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:23Z"
+    },
+    {
+      "kind": "store_gift",
+      "code": "store-a186bcda",
+      "url": "https://store.supercell.com/clashofclans/product/free-gift-/a186bcda",
+      "label": "1x Clan Castle Cake",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:12Z",
+      "new_since_start": false,
+      "source_count": 1,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:21Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "ee24494a-2b05-4779-a5db-85568c1bbc7f",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=ee24494a-2b05-4779-a5db-85568c1bbc7f",
+      "label": "3 Million Elixir",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:12Z",
+      "new_since_start": false,
+      "source_count": 1,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:22Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "e490e8a8-aaf3-430d-b083-0dcc7521f539",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=e490e8a8-aaf3-430d-b083-0dcc7521f539",
+      "label": "3x Power Pancakes",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:12Z",
+      "new_since_start": false,
+      "source_count": 1,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:22Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "e3ed5655-8989-41ac-9d4a-d4dea790b9db",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=e3ed5655-8989-41ac-9d4a-d4dea790b9db",
+      "label": "1x Study Soup",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:12Z",
+      "new_since_start": false,
+      "source_count": 1,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:21Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "d369a121-df47-47bd-8c09-14cd15d7eb23",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=d369a121-df47-47bd-8c09-14cd15d7eb23",
+      "label": "1x Builder Bite",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:12Z",
+      "new_since_start": false,
+      "source_count": 1,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:21Z"
+    },
+    {
+      "kind": "voucher",
+      "code": "0e9d7d88-9098-4770-894e-81d9f03a7f61",
+      "url": "https://link.clashofclans.com/en/?action=voucher&code=0e9d7d88-9098-4770-894e-81d9f03a7f61",
+      "label": "1x Mighty Morsel",
+      "official": false,
+      "posted": "",
+      "expires": "",
+      "status": "listed",
+      "first_seen": "2026-12-28T07:23:12Z",
+      "new_since_start": false,
+      "source_count": 1,
+      "trusted": "agreed",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
+        }
+      ],
+      "last_seen": "2026-12-28T09:58:21Z"
+    }
+  ]
+}
