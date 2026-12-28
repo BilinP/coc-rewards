@@ -1,7 +1,7 @@
 {
   "api_version": 1,
   "name": "Clash of Clans reward links",
-  "updated": "2026-12-28T21:28:48Z",
+  "updated": "2026-12-28T21:37:17Z",
   "rules": {
     "min_sources": 3,
     "fresh_days": 7
@@ -36,6 +36,7 @@
     }
   },
   "schema": "https://raw.githubusercontent.com/BilinP/coc-rewards/main/api/v1/schema.json",
+  "sources": "https://raw.githubusercontent.com/BilinP/coc-rewards/main/api/v1/sources.json",
   "docs": "https://raw.githubusercontent.com/BilinP/coc-rewards/main/API.md",
   "note": "Supercell has no public way to check a voucher: a listed link may already be used up. Only the game can tell."
 }

@@ -22,6 +22,18 @@ CREATE TABLE IF NOT EXISTS vouchers (
 );
 CREATE TABLE IF NOT EXISTS pages (url TEXT PRIMARY KEY, first_fetched TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS meta (key TEXT PRIMARY KEY, value TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS site_health (
+  url TEXT PRIMARY KEY,           -- the source page
+  first_check TEXT NOT NULL,
+  last_check TEXT NOT NULL,
+  last_ok TEXT NOT NULL DEFAULT '',
+  last_error TEXT NOT NULL DEFAULT '',
+  fails_in_a_row INTEGER NOT NULL DEFAULT 0,
+  checks INTEGER NOT NULL DEFAULT 0,
+  ok_checks INTEGER NOT NULL DEFAULT 0,
+  links_now INTEGER NOT NULL DEFAULT 0,  -- official links on the page at the last good check
+  last_new_link TEXT NOT NULL DEFAULT '' -- last time this page had a link we hadn't seen
+);
 """
 
 
@@ -104,6 +116,32 @@ class Store:
     def set_meta(self, key: str, value: str):
         self.db.execute("INSERT OR REPLACE INTO meta VALUES (?, ?)", (key, value))
         self.db.commit()
+
+    # source health
+    def record_check(self, url: str, ok: bool, error: str = "", links: int = 0, new: int = 0,
+                     when: str | None = None):
+        """One check of a source page: worked (with how many links, how many new) or failed."""
+        when = when or now_iso()
+        self.db.execute("INSERT OR IGNORE INTO site_health (url, first_check, last_check)"
+                        " VALUES (?,?,?)", (url, when, when))
+        if ok:
+            self.db.execute(
+                "UPDATE site_health SET last_check=?, last_ok=?, last_error='', fails_in_a_row=0,"
+                " checks=checks+1, ok_checks=ok_checks+1, links_now=?,"
+                " last_new_link=CASE WHEN ? > 0 THEN ? ELSE last_new_link END WHERE url=?",
+                (when, when, links, new, when, url))
+        else:
+            self.db.execute(
+                "UPDATE site_health SET last_check=?, last_error=?, fails_in_a_row=fails_in_a_row+1,"
+                " checks=checks+1 WHERE url=?", (when, error[:300], url))
+        self.db.commit()
+
+    def listed_on(self, code: str, page_url: str) -> bool:
+        row = self.db.execute("SELECT sources FROM vouchers WHERE code=?", (code,)).fetchone()
+        return bool(row) and any(s["url"] == page_url for s in json.loads(row["sources"]))
+
+    def health(self) -> list[dict]:
+        return [dict(r) for r in self.db.execute("SELECT * FROM site_health ORDER BY url")]
 
     # pages
     def page_is_settled(self, url: str, recheck_days: float) -> bool:

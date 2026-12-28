@@ -52,23 +52,35 @@ def scan(source: Source, fetcher: Fetcher, store: Store) -> tuple[int, int]:
             log.warning("%s: %s", source.name, e)
             continue  # generator may be finished after an error; loop ends on StopIteration
         vouchers = find_links(text)
+        page_new = 0
+        page_added = 0  # links this page didn't list before (even if another site did)
         for v in vouchers:
             seen += 1
-            new += store.add_voucher(v.code, v.url, v.label, source.name, page_url, source.official,
-                                     posted=v.posted, kind=v.kind, expires=v.expires,
-                                     expired=v.expired)
+            page_added += not store.listed_on(v.code, page_url)
+            page_new += store.add_voucher(v.code, v.url, v.label, source.name, page_url,
+                                          source.official, posted=v.posted, kind=v.kind,
+                                          expires=v.expires, expired=v.expired)
+        new += page_new
+        if isinstance(source, WebPages):
+            # A page's own "new" only counts once the first run is over (before that,
+            # everything looks new).
+            store.record_check(page_url, ok=True, links=len(vouchers),
+                               new=0 if store.first_run else page_added)
     return seen, new
 
 
 def build_site(store: Store, min_sources: int, fresh_days: int, base_url: str = "") -> dict[str, str]:
     """All API files. 'updated' only moves when the data itself changes."""
     vouchers = store.vouchers()
-    files = build_api(vouchers, min_sources, fresh_days, store.get_meta("updated"), base_url)
+    health = store.health()
+    files = build_api(vouchers, min_sources, fresh_days, store.get_meta("updated"), base_url,
+                      health=health)
     digest = data_hash(files)
     if digest != store.get_meta("data_hash"):
         store.set_meta("data_hash", digest)
         store.set_meta("updated", now_iso())
-        files = build_api(vouchers, min_sources, fresh_days, store.get_meta("updated"), base_url)
+        files = build_api(vouchers, min_sources, fresh_days, store.get_meta("updated"), base_url,
+                          health=health)
     return files
 
 

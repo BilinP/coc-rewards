@@ -1,0 +1,115 @@
+{
+  "api_version": 1,
+  "endpoint": "sources",
+  "description": "Health of each source site. status: ok, failing (last check failed), broken (6+ failed checks in a row), empty (no official links on the page), stale (no new link for 60 days). only_here = live links no other source has (how useful it is).",
+  "updated": "2026-12-28T21:37:17Z",
+  "count": 5,
+  "summary": {
+    "ok": 5,
+    "failing": 0,
+    "broken": 0,
+    "empty": 0,
+    "stale": 0
+  },
+  "data": [
+    {
+      "url": "https://brawlnetwork.com/coc-rewards/",
+      "site": "brawlnetwork.com",
+      "status": "ok",
+      "last_check": "2026-12-28",
+      "last_ok": "2026-12-28",
+      "last_error": "",
+      "fails_in_a_row": 0,
+      "watched_since": "2026-12-28",
+      "links_on_page": 14,
+      "links_ever": 14,
+      "live_links": 14,
+      "only_here": 0,
+      "with_end_date": 0,
+      "last_new_link": "",
+      "newest_posted": "2026-12-25",
+      "notes": []
+    },
+    {
+      "url": "https://clashloot.gg/coc/codes",
+      "site": "clashloot.gg",
+      "status": "ok",
+      "last_check": "2026-12-28",
+      "last_ok": "2026-12-28",
+      "last_error": "",
+      "fails_in_a_row": 0,
+      "watched_since": "2026-12-28",
+      "links_on_page": 4,
+      "links_ever": 4,
+      "live_links": 4,
+      "only_here": 3,
+      "with_end_date": 2,
+      "last_new_link": "",
+      "newest_posted": "2026-12-28",
+      "notes": [
+        "3 live link(s) no other source has"
+      ]
+    },
+    {
+      "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/",
+      "site": "gamingonphone.com",
+      "status": "ok",
+      "last_check": "2026-12-28",
+      "last_ok": "2026-12-28",
+      "last_error": "",
+      "fails_in_a_row": 0,
+      "watched_since": "2026-12-28",
+      "links_on_page": 50,
+      "links_ever": 50,
+      "live_links": 2,
+      "only_here": 1,
+      "with_end_date": 0,
+      "last_new_link": "",
+      "newest_posted": "2026-01-28",
+      "notes": [
+        "watched for 0 day(s); too early to call it stale",
+        "1 live link(s) no other source has"
+      ]
+    },
+    {
+      "url": "https://keygold.gg/blog/detail/clash-of-clans-codes",
+      "site": "keygold.gg",
+      "status": "ok",
+      "last_check": "2026-12-28",
+      "last_ok": "2026-12-28",
+      "last_error": "",
+      "fails_in_a_row": 0,
+      "watched_since": "2026-12-28",
+      "links_on_page": 15,
+      "links_ever": 15,
+      "live_links": 15,
+      "only_here": 1,
+      "with_end_date": 0,
+      "last_new_link": "",
+      "newest_posted": "2026-12-25",
+      "notes": [
+        "1 live link(s) no other source has"
+      ]
+    },
+    {
+      "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans",
+      "site": "shortandsweetinfo.com",
+      "status": "ok",
+      "last_check": "2026-12-28",
+      "last_ok": "2026-12-28",
+      "last_error": "",
+      "fails_in_a_row": 0,
+      "watched_since": "2026-12-28",
+      "links_on_page": 29,
+      "links_ever": 30,
+      "live_links": 0,
+      "only_here": 0,
+      "with_end_date": 1,
+      "last_new_link": "",
+      "newest_posted": "",
+      "notes": [
+        "watched for 0 day(s); too early to call it stale"
+      ]
+    }
+  ]
+}

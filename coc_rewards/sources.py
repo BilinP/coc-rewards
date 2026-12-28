@@ -16,12 +16,15 @@ log = logging.getLogger(__name__)
 Page = tuple[str, str]
 
 
-def _get_or_skip(fetcher, url: str, source: str):
-    """Fetch one page; on failure log and return None so other pages still run."""
+def _get_or_skip(fetcher, url: str, source: str, store=None):
+    """Fetch one page; on failure log (and record in the health report) and return None so
+    other pages still run."""
     try:
         return fetcher.get(url)
     except FetchError as e:
         log.warning("%s: skipped %s", source, e)
+        if store is not None and hasattr(store, "record_check"):
+            store.record_check(url, ok=False, error=str(e))
         return None
 
 
@@ -60,7 +63,7 @@ class WebPages(Source):
 
     def pages(self, fetcher, store):
         for url in self.urls:
-            text = _get_or_skip(fetcher, url, self.name)
+            text = _get_or_skip(fetcher, url, self.name, store)
             if text is not None:
                 yield url, text
 

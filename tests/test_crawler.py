@@ -392,7 +392,8 @@ class ApiTests(unittest.TestCase):
                               "https://raw.githubusercontent.com/o/r/main", date(2026, 12, 28))
         self.assertEqual(sorted(files), ["api/v1/active.json", "api/v1/history.json",
                                          "api/v1/index.json", "api/v1/rewards.json",
-                                         "api/v1/schema.json", "api/v1/store-gifts.json",
+                                         "api/v1/schema.json", "api/v1/sources.json",
+                                         "api/v1/store-gifts.json",
                                          "api/v1/vouchers.json", "rewards.json"])
         get = lambda n: json.loads(files[f"api/v1/{n}.json"])
         self.assertEqual(get("rewards")["count"], 3)
@@ -407,6 +408,58 @@ class ApiTests(unittest.TestCase):
                          "https://raw.githubusercontent.com/o/r/main/api/v1/active.json")
         self.assertEqual(idx["counts"]["history"], 4)
         self.assertEqual(get("rewards")["updated"], "2026-12-28T01:00:00Z")
+
+    def test_source_health_report(self):
+        from datetime import date
+        from coc_rewards import api
+        rec = self.store.record_check
+        rec("https://a.com/", ok=True, links=5, new=1, when="2026-12-28T00:00:00Z")
+        for _ in range(6):
+            rec("https://dead.com/", ok=False, error="HTTP 403 for https://dead.com/",
+                when="2026-12-28T00:00:00Z")
+        rec("https://empty.com/", ok=True, links=0, when="2026-12-28T00:00:00Z")
+        rec("https://flaky.com/", ok=True, links=3, when="2026-12-27T00:00:00Z")
+        rec("https://flaky.com/", ok=False, error="timed out", when="2026-12-28T00:00:00Z")
+        rec("https://old.com/", ok=True, links=2, when="2026-09-01T00:00:00Z")
+        rec("https://old.com/", ok=True, links=2, when="2026-12-28T00:00:00Z")
+        files = api.build_api(self.store.vouchers(), 3, 7, "x", today=date(2026, 12, 28),
+                              health=self.store.health())
+        rep = json.loads(files["api/v1/sources.json"])
+        st = {r["site"]: r for r in rep["data"]}
+        self.assertEqual({k: v["status"] for k, v in st.items()},
+                         {"a.com": "ok", "dead.com": "broken", "empty.com": "empty",
+                          "flaky.com": "failing", "old.com": "stale"})
+        self.assertEqual(st["dead.com"]["last_error"], "HTTP 403 for https://dead.com/")
+        self.assertEqual(st["flaky.com"]["last_ok"], "2026-12-27")
+        # a.com lists the Study Soup link (only there, and live)
+        self.assertEqual((st["a.com"]["live_links"], st["a.com"]["only_here"]), (1, 1))
+        self.assertEqual(rep["summary"]["broken"], 1)
+
+    def test_failed_fetch_is_recorded(self):
+        src = sources.WebPages(urls=["https://bad.example/"])
+        with tempfile.TemporaryDirectory() as d:
+            store = Store(os.path.join(d, "db"))
+            main.run_once(store, FakeFetcher({}, fail=["https://bad.example/"]), [src],
+                          os.path.join(d, "rewards.json"), None)
+            [h] = store.health()
+            self.assertEqual((h["url"], h["fails_in_a_row"]), ("https://bad.example/", 1))
+            self.assertTrue(os.path.exists(os.path.join(d, "site", "api", "v1", "sources.json")))
+            store.close()
+
+    def test_page_new_link_counts_links_new_to_that_page(self):
+        good = "https://good.example/"
+        other = "https://other.example/"
+        link = f"https://link.clashofclans.com/?action=voucher&code={CODE}"
+        with tempfile.TemporaryDirectory() as d:
+            store = Store(os.path.join(d, "db"))
+            run = lambda pages, urls: main.run_once(store, FakeFetcher(pages), [sources.WebPages(urls=urls)],
+                                                    os.path.join(d, "rewards.json"), None)
+            run({other: "nothing"}, [other])          # first run: baseline
+            run({other: link}, [other])               # other site adds it
+            run({good: link, other: link}, [good, other])  # good adds it later: new to good
+            h = {r["url"]: r for r in store.health()}
+            self.assertTrue(h[good]["last_new_link"])
+            store.close()
 
     def test_updated_only_moves_when_data_changes(self):
         a = main.build_site(self.store, 3, 7)

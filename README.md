@@ -73,7 +73,8 @@ It doesn't mean it still works.
 ## Output: the API (`api/v1/`), see [API.md](API.md)
 
 Each run builds `api/v1/index.json`, `rewards.json`, `active.json`, `vouchers.json`,
-`store-gifts.json`, `history.json` and `schema.json`. Every changed file goes to GitHub in
+`store-gifts.json`, `history.json`, `schema.json` and `sources.json` (health of each source
+site: working, broken, empty or stale, plus how many live links only it has). Every changed file goes to GitHub in
 **one commit**, and only when the data really changed. After a commit the crawler asks
 jsDelivr to refresh its cached copies. The same files are kept on the NAS under
 `data/site/`. The root `rewards.json` below is the older single-file layout, kept for
