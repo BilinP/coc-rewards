@@ -2,8 +2,8 @@
   "api_version": 1,
   "endpoint": "rewards",
   "description": "Every live, trusted reward link (vouchers and store gifts), newest first.",
-  "updated": "2026-12-30T08:53:04Z",
-  "count": 20,
+  "updated": "2026-12-31T00:33:10Z",
+  "count": 19,
   "data": [
     {
       "kind": "store_gift",
@@ -15,26 +15,6 @@
       "expires": "2026-12-31",
       "status": "active",
       "first_seen": "2026-12-30T08:53:03Z",
-      "new_since_start": true,
-      "source_count": 1,
-      "trusted": "end_date",
-      "sources": [
-        {
-          "name": "fan-sites",
-          "url": "https://clashloot.gg/coc/codes"
-        }
-      ]
-    },
-    {
-      "kind": "store_gift",
-      "code": "store-4f7c7839",
-      "url": "https://store.supercell.com/clashofclans/product/free-gift-/4f7c7839",
-      "label": "x200000 Gold",
-      "official": false,
-      "posted": "2026-12-29",
-      "expires": "2026-12-30",
-      "status": "active",
-      "first_seen": "2026-12-29T08:42:17Z",
       "new_since_start": true,
       "source_count": 1,
       "trusted": "end_date",

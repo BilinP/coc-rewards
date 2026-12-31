@@ -2,7 +2,7 @@
   "api_version": 1,
   "endpoint": "history",
   "description": "Every link ever found, including expired and removed ones.",
-  "updated": "2026-12-30T08:53:04Z",
+  "updated": "2026-12-31T00:33:10Z",
   "count": 75,
   "data": [
     {
@@ -24,7 +24,7 @@
           "url": "https://clashloot.gg/coc/codes"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "store_gift",
@@ -34,11 +34,11 @@
       "official": false,
       "posted": "2026-12-29",
       "expires": "2026-12-30",
-      "status": "active",
+      "status": "expired",
       "first_seen": "2026-12-29T08:42:17Z",
       "new_since_start": true,
       "source_count": 1,
-      "trusted": "end_date",
+      "trusted": null,
       "sources": [
         {
           "name": "fan-sites",
@@ -91,7 +91,7 @@
           "url": "https://keygold.gg/blog/detail/clash-of-clans-codes"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -116,7 +116,7 @@
           "url": "https://keygold.gg/blog/detail/clash-of-clans-codes"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -141,7 +141,7 @@
           "url": "https://keygold.gg/blog/detail/clash-of-clans-codes"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -166,7 +166,7 @@
           "url": "https://keygold.gg/blog/detail/clash-of-clans-codes"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -191,7 +191,7 @@
           "url": "https://keygold.gg/blog/detail/clash-of-clans-codes"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -216,7 +216,7 @@
           "url": "https://keygold.gg/blog/detail/clash-of-clans-codes"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -241,7 +241,7 @@
           "url": "https://keygold.gg/blog/detail/clash-of-clans-codes"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -266,7 +266,7 @@
           "url": "https://keygold.gg/blog/detail/clash-of-clans-codes"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -291,7 +291,7 @@
           "url": "https://keygold.gg/blog/detail/clash-of-clans-codes"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -316,7 +316,7 @@
           "url": "https://keygold.gg/blog/detail/clash-of-clans-codes"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -341,7 +341,7 @@
           "url": "https://keygold.gg/blog/detail/clash-of-clans-codes"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -366,7 +366,7 @@
           "url": "https://keygold.gg/blog/detail/clash-of-clans-codes"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -391,7 +391,7 @@
           "url": "https://keygold.gg/blog/detail/clash-of-clans-codes"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "store_gift",
@@ -412,7 +412,7 @@
           "url": "https://clashloot.gg/coc/codes"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -433,7 +433,7 @@
           "url": "https://clashloot.gg/coc/codes"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -466,7 +466,7 @@
           "url": "https://keygold.gg/blog/detail/clash-of-clans-codes"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "store_gift",
@@ -487,7 +487,7 @@
           "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -508,7 +508,7 @@
           "url": "https://keygold.gg/blog/detail/clash-of-clans-codes"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -518,11 +518,11 @@
       "official": false,
       "posted": "",
       "expires": "",
-      "status": "listed",
+      "status": "removed",
       "first_seen": "2026-12-28T07:23:32Z",
       "new_since_start": false,
       "source_count": 1,
-      "trusted": "agreed",
+      "trusted": null,
       "sources": [
         {
           "name": "fan-sites",
@@ -550,7 +550,7 @@
           "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -571,7 +571,7 @@
           "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -592,7 +592,7 @@
           "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -613,7 +613,7 @@
           "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -634,7 +634,7 @@
           "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -655,7 +655,7 @@
           "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -676,7 +676,7 @@
           "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -697,7 +697,7 @@
           "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -722,7 +722,7 @@
           "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -743,7 +743,7 @@
           "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -764,7 +764,7 @@
           "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -785,7 +785,7 @@
           "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -810,7 +810,7 @@
           "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -835,7 +835,7 @@
           "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -860,7 +860,7 @@
           "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -885,7 +885,7 @@
           "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -910,7 +910,7 @@
           "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -935,7 +935,7 @@
           "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -960,7 +960,7 @@
           "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -985,7 +985,7 @@
           "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -1010,7 +1010,7 @@
           "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -1035,7 +1035,7 @@
           "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -1060,7 +1060,7 @@
           "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -1085,7 +1085,7 @@
           "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -1110,7 +1110,7 @@
           "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -1135,7 +1135,7 @@
           "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -1160,7 +1160,7 @@
           "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -1185,7 +1185,7 @@
           "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -1210,7 +1210,7 @@
           "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -1231,7 +1231,7 @@
           "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -1252,7 +1252,7 @@
           "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -1277,7 +1277,7 @@
           "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -1302,7 +1302,7 @@
           "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -1327,7 +1327,7 @@
           "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -1352,7 +1352,7 @@
           "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -1373,7 +1373,7 @@
           "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -1398,7 +1398,7 @@
           "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -1419,7 +1419,7 @@
           "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -1440,7 +1440,7 @@
           "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "store_gift",
@@ -1461,7 +1461,7 @@
           "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -1486,7 +1486,7 @@
           "url": "https://shortandsweetinfo.com/clash-of-clans/claim-a-reward-in-clash-of-clans"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -1507,7 +1507,7 @@
           "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -1528,7 +1528,7 @@
           "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -1549,7 +1549,7 @@
           "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -1570,7 +1570,7 @@
           "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -1591,7 +1591,7 @@
           "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -1612,7 +1612,7 @@
           "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "store_gift",
@@ -1633,7 +1633,7 @@
           "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -1654,7 +1654,7 @@
           "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -1675,7 +1675,7 @@
           "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -1696,7 +1696,7 @@
           "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -1717,7 +1717,7 @@
           "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "kind": "voucher",
@@ -1738,7 +1738,7 @@
           "url": "https://gamingonphone.com/guides/clash-of-clans-free-rewards-and-how-to-claim-them/"
         }
       ],
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     }
   ]
 }
