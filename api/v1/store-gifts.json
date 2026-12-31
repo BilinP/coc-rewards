@@ -2,9 +2,29 @@
   "api_version": 1,
   "endpoint": "store-gifts",
   "description": "Live Supercell Store gifts only (claim with a Supercell ID).",
-  "updated": "2026-12-31T08:37:01Z",
-  "count": 4,
+  "updated": "2026-12-31T14:39:58Z",
+  "count": 5,
   "data": [
+    {
+      "kind": "store_gift",
+      "code": "store-48e4feab",
+      "url": "https://store.supercell.com/clashofclans/product/a-gift-for-you-/48e4feab",
+      "label": "x1 Hammer of Building + x1 Rune of Gold + x3 Builder Potion + x10 Wall Ring",
+      "official": false,
+      "posted": "2026-12-31",
+      "expires": "2027-01-07",
+      "status": "active",
+      "first_seen": "2026-12-31T14:39:56Z",
+      "new_since_start": true,
+      "source_count": 1,
+      "trusted": "end_date",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://clashloot.gg/coc/codes"
+        }
+      ]
+    },
     {
       "kind": "store_gift",
       "code": "store-456cbf2f",
