@@ -2,29 +2,9 @@
   "api_version": 1,
   "endpoint": "active",
   "description": "Live links with a known end date that hasn't passed, ending soonest first.",
-  "updated": "2026-12-31T16:41:01Z",
-  "count": 4,
+  "updated": "2027-01-01T00:44:57Z",
+  "count": 3,
   "data": [
-    {
-      "kind": "store_gift",
-      "code": "store-204de852",
-      "url": "https://store.supercell.com/clashofclans/product/free-gift-/204de852",
-      "label": "x200000 Elixir",
-      "official": false,
-      "posted": "2026-12-30",
-      "expires": "2026-12-31",
-      "status": "active",
-      "first_seen": "2026-12-30T08:53:03Z",
-      "new_since_start": true,
-      "source_count": 1,
-      "trusted": "end_date",
-      "sources": [
-        {
-          "name": "fan-sites",
-          "url": "https://clashloot.gg/coc/codes"
-        }
-      ]
-    },
     {
       "kind": "store_gift",
       "code": "store-456cbf2f",
