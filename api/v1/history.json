@@ -2,9 +2,30 @@
   "api_version": 1,
   "endpoint": "history",
   "description": "Every link ever found, including expired and removed ones.",
-  "updated": "2027-01-01T08:48:55Z",
-  "count": 78,
+  "updated": "2027-01-01T19:54:19Z",
+  "count": 79,
   "data": [
+    {
+      "kind": "store_gift",
+      "code": "store-8239f51e",
+      "url": "https://store.supercell.com/clashofclans/product/happy-new-year-/8239f51e",
+      "label": "x1 Card Pack + x1 Clan Castle Slice",
+      "official": false,
+      "posted": "2027-01-01",
+      "expires": "2027-02-01",
+      "status": "active",
+      "first_seen": "2027-01-01T19:54:17Z",
+      "new_since_start": true,
+      "source_count": 1,
+      "trusted": "end_date",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://clashloot.gg/coc/codes"
+        }
+      ],
+      "last_seen": "2027-01-01"
+    },
     {
       "kind": "store_gift",
       "code": "store-83746334",
