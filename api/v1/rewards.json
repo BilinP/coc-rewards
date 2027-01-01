@@ -2,9 +2,29 @@
   "api_version": 1,
   "endpoint": "rewards",
   "description": "Every live, trusted reward link (vouchers and store gifts), newest first.",
-  "updated": "2027-01-01T00:44:57Z",
-  "count": 20,
+  "updated": "2027-01-01T08:48:55Z",
+  "count": 21,
   "data": [
+    {
+      "kind": "store_gift",
+      "code": "store-83746334",
+      "url": "https://store.supercell.com/clashofclans/product/free-gift-/83746334",
+      "label": "x200000 Elixir",
+      "official": false,
+      "posted": "2027-01-01",
+      "expires": "2027-01-02",
+      "status": "active",
+      "first_seen": "2027-01-01T08:48:54Z",
+      "new_since_start": true,
+      "source_count": 1,
+      "trusted": "end_date",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://clashloot.gg/coc/codes"
+        }
+      ]
+    },
     {
       "kind": "store_gift",
       "code": "store-48e4feab",

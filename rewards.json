@@ -3,8 +3,28 @@
   "about": "Clash of Clans reward (voucher) links found on public pages. kind 'voucher' = link.clashofclans.com voucher link, 'store_gift' = Supercell Store free-gift product. 'posted' = date the source page says it was added (empty if unknown). 'expires' = end date a page gives (empty if none). 'status': 'active' (end date not passed), 'listed' (still on a site, no end date known), 'expired' or 'removed' (no site has listed it for 2 days); expired and removed links are never listed here. Supercell has no public way to check a voucher, so a listed link may still be used up or already claimed. A link is listed if a page gives a future end date ('end_date'), at least 3 different websites list it ('agreed'), or it was added in the last 7 days ('fresh'); see 'trusted'.",
   "min_sources": 3,
   "fresh_days": 7,
-  "count": 20,
+  "count": 21,
   "vouchers": [
+    {
+      "kind": "store_gift",
+      "code": "store-83746334",
+      "url": "https://store.supercell.com/clashofclans/product/free-gift-/83746334",
+      "label": "x200000 Elixir",
+      "official": false,
+      "posted": "2027-01-01",
+      "expires": "2027-01-02",
+      "status": "active",
+      "first_seen": "2027-01-01T08:48:54Z",
+      "new_since_start": true,
+      "source_count": 1,
+      "trusted": "end_date",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://clashloot.gg/coc/codes"
+        }
+      ]
+    },
     {
       "kind": "store_gift",
       "code": "store-48e4feab",

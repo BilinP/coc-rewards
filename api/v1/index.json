@@ -1,17 +1,17 @@
 {
   "api_version": 1,
   "name": "Clash of Clans reward links",
-  "updated": "2027-01-01T00:44:57Z",
+  "updated": "2027-01-01T08:48:55Z",
   "rules": {
     "min_sources": 3,
     "fresh_days": 7
   },
   "counts": {
-    "rewards": 20,
-    "active": 3,
+    "rewards": 21,
+    "active": 4,
     "vouchers": 16,
-    "store-gifts": 4,
-    "history": 77
+    "store-gifts": 5,
+    "history": 78
   },
   "endpoints": {
     "rewards": {

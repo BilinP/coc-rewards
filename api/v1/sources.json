@@ -2,7 +2,7 @@
   "api_version": 1,
   "endpoint": "sources",
   "description": "Health of each source site. status: ok, failing (last check failed), broken (6+ failed checks in a row), empty (no official links on the page), stale (no new link for 60 days). only_here = live links no other source has (how useful it is).",
-  "updated": "2027-01-01T00:44:57Z",
+  "updated": "2027-01-01T08:48:55Z",
   "count": 5,
   "summary": {
     "ok": 5,
@@ -39,15 +39,15 @@
       "last_error": "",
       "fails_in_a_row": 0,
       "watched_since": "2026-12-28",
-      "links_on_page": 4,
-      "links_ever": 8,
-      "live_links": 5,
-      "only_here": 4,
-      "with_end_date": 6,
-      "last_new_link": "2026-12-31",
-      "newest_posted": "2026-12-31",
+      "links_on_page": 3,
+      "links_ever": 9,
+      "live_links": 6,
+      "only_here": 5,
+      "with_end_date": 7,
+      "last_new_link": "2027-01-01",
+      "newest_posted": "2027-01-01",
       "notes": [
-        "4 live link(s) no other source has"
+        "5 live link(s) no other source has"
       ]
     },
     {
