@@ -2,8 +2,8 @@
   "api_version": 1,
   "endpoint": "store-gifts",
   "description": "Live Supercell Store gifts only (claim with a Supercell ID).",
-  "updated": "2027-01-01T19:54:19Z",
-  "count": 6,
+  "updated": "2027-01-02T00:56:52Z",
+  "count": 5,
   "data": [
     {
       "kind": "store_gift",
@@ -55,26 +55,6 @@
       "expires": "2027-01-07",
       "status": "active",
       "first_seen": "2026-12-31T14:39:56Z",
-      "new_since_start": true,
-      "source_count": 1,
-      "trusted": "end_date",
-      "sources": [
-        {
-          "name": "fan-sites",
-          "url": "https://clashloot.gg/coc/codes"
-        }
-      ]
-    },
-    {
-      "kind": "store_gift",
-      "code": "store-456cbf2f",
-      "url": "https://store.supercell.com/clashofclans/product/free-gift-/456cbf2f",
-      "label": "x200000 Gold",
-      "official": false,
-      "posted": "2026-12-31",
-      "expires": "2027-01-01",
-      "status": "active",
-      "first_seen": "2026-12-31T08:36:59Z",
       "new_since_start": true,
       "source_count": 1,
       "trusted": "end_date",
