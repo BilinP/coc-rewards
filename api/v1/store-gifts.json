@@ -2,9 +2,29 @@
   "api_version": 1,
   "endpoint": "store-gifts",
   "description": "Live Supercell Store gifts only (claim with a Supercell ID).",
-  "updated": "2027-01-02T08:02:00Z",
-  "count": 5,
+  "updated": "2027-01-02T09:02:36Z",
+  "count": 6,
   "data": [
+    {
+      "kind": "store_gift",
+      "code": "store-65847d51",
+      "url": "https://store.supercell.com/clashofclans/product/free-gift-/65847d51",
+      "label": "x5 Gems",
+      "official": false,
+      "posted": "2027-01-02",
+      "expires": "2027-01-03",
+      "status": "active",
+      "first_seen": "2027-01-02T09:02:35Z",
+      "new_since_start": true,
+      "source_count": 1,
+      "trusted": "end_date",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://clashloot.gg/coc/codes"
+        }
+      ]
+    },
     {
       "kind": "store_gift",
       "code": "store-8239f51e",

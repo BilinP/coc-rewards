@@ -2,9 +2,30 @@
   "api_version": 1,
   "endpoint": "history",
   "description": "Every link ever found, including expired and removed ones.",
-  "updated": "2027-01-02T08:02:00Z",
-  "count": 79,
+  "updated": "2027-01-02T09:02:36Z",
+  "count": 80,
   "data": [
+    {
+      "kind": "store_gift",
+      "code": "store-65847d51",
+      "url": "https://store.supercell.com/clashofclans/product/free-gift-/65847d51",
+      "label": "x5 Gems",
+      "official": false,
+      "posted": "2027-01-02",
+      "expires": "2027-01-03",
+      "status": "active",
+      "first_seen": "2027-01-02T09:02:35Z",
+      "new_since_start": true,
+      "source_count": 1,
+      "trusted": "end_date",
+      "sources": [
+        {
+          "name": "fan-sites",
+          "url": "https://clashloot.gg/coc/codes"
+        }
+      ],
+      "last_seen": "2027-01-02"
+    },
     {
       "kind": "store_gift",
       "code": "store-8239f51e",
